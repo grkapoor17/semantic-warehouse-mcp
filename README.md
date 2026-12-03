@@ -1,5 +1,9 @@
 # semantic-warehouse-mcp
 
+[npm](https://www.npmjs.com/package/semantic-warehouse-mcp) ·
+[MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.grkapoor17/semantic-warehouse-mcp) ·
+[Write-up: what the eval found](https://gautamkapoor.com/writing/semantic-warehouse-mcp)
+
 An [MCP](https://modelcontextprotocol.io) server that gives AI agents **guarded, read-only SQL access** to a data
 warehouse, plus **dbt semantic-layer metrics** compiled straight from your project's `semantic_manifest.json`, with no
 dbt Cloud and no MetricFlow server required.
